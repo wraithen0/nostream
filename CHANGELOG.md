@@ -1,5 +1,13 @@
 # nostream
 
+## 3.19.1
+
+### Patch Changes
+
+- [#1585](https://github.com/cameri/nostream/pull/1585) [`3e61777`](https://github.com/cameri/nostream/commit/3e61777dc6bfbe38f0276a4dd8dab1e6e8c96348) Thanks [@Priyanshubhartistm](https://github.com/Priyanshubhartistm)! - A report, DVM job request or contact list event that the relay has banned is now answered with `blocked:` instead of `duplicate:`.
+
+- [#1605](https://github.com/cameri/nostream/pull/1605) [`6f076ea`](https://github.com/cameri/nostream/commit/6f076eae6a4284f4bd54bc8e5106367164080739) Thanks [@Ferryx349](https://github.com/Ferryx349)! - A deletion request (kind 5) that names an earlier deletion request no longer deletes it. NIP-09 says such a request has no effect and that relays should keep serving deletion requests, but the relay soft-deleted the earlier one, so clients stopped seeing it. The new request is still stored. Imports and peering sync, which delete through the same statement, behave the same way.
+
 ## 3.19.0
 
 ### Minor Changes
